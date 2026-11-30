@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T13:05:32.863Z",
+  "generatedAt": "2026-11-30T15:03:40.016Z",
   "stations": [
     {
       "id": "rm:1-splash-jazz",
@@ -337,6 +337,16 @@
       "name": "Algorythme Radio",
       "country": "FR",
       "streamUrl": "https://radio3.pro-fhi.net/flux-ejzloxke/stream",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=algorythmeradio.com&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:algorythme-uk-garage",
+      "name": "Algorythme UK Garage",
+      "country": "FR",
+      "streamUrl": "https://ukg.algorythmeradio.com/stream",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=algorythmeradio.com&sz=128",
       "genre": "",
       "bitrate": 0,
@@ -1163,6 +1173,16 @@
       "codec": ""
     },
     {
+      "id": "rm:cocorico-radio",
+      "name": "Cocorico Radio",
+      "country": "FR",
+      "streamUrl": "https://play.radioking.io/cocorico",
+      "faviconUrl": "https://static-media.streema.com/media/cache/7f/8c/7f8c5700243b18bf8d63c352a28512fa.jpg",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
       "id": "rm:collector-radio",
       "name": "Collector Radio",
       "country": "FR",
@@ -1468,6 +1488,16 @@
       "country": "FR",
       "streamUrl": "https://radio.egrego.re/radio/8000/radio.mp3",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=egrego.re&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:eklectywaves-the-sharing-radio",
+      "name": "EklectyWaves - The Sharing Radio",
+      "country": "FR",
+      "streamUrl": "https://play.radioking.io/eklectywaves-the-sharing-radio",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=eklectywaves.com&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -2363,6 +2393,16 @@
       "codec": ""
     },
     {
+      "id": "rm:frequence-7",
+      "name": "Fréquence 7",
+      "country": "FR",
+      "streamUrl": "https://live.aurafm.org/Frequence7",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=frequence7.net&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
       "id": "rm:frequence-des-loisirs-100-4",
       "name": "Fréquence Des Loisirs 100.4",
       "country": "FR",
@@ -2528,6 +2568,56 @@
       "country": "FR",
       "streamUrl": "https://listen.radioking.com/radio/628636/stream/691054",
       "faviconUrl": "https://static-media.streema.com/media/cache/f3/e6/f3e6389f589566499e9363936f116957.png",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:galaxie-radio-retro",
+      "name": "Galaxie Radio - Retro",
+      "country": "FR",
+      "streamUrl": "https://listen.radioking.com/radio/15686/stream/85258",
+      "faviconUrl": "https://static-media.streema.com/media/cache/4f/de/4fdeafe4a440bf9301a982f8bef8c211.png",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:galaxie-vintage",
+      "name": "Galaxie Vintage",
+      "country": "FR",
+      "streamUrl": "https://www.radioking.com/play/galaxievintage",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=galaxie-radio1.radio-website.com&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:galaxietek",
+      "name": "GalaxieTek",
+      "country": "FR",
+      "streamUrl": "https://fr.radioking.com/play/galaxietek",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=galaxieradio.fr&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:generation-jul",
+      "name": "Génération JUL",
+      "country": "FR",
+      "streamUrl": "https://generations-jul.ice.infomaniak.ch/generations-jul.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=generations.fr&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:generation-mix",
+      "name": "Génération Mix",
+      "country": "FR",
+      "streamUrl": "https://ecmanager2.pro-fhi.net/generationmix",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=generation-mix.fr&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -2943,6 +3033,16 @@
       "codec": ""
     },
     {
+      "id": "rm:hotmix-happy",
+      "name": "Hotmix - Happy",
+      "country": "FR",
+      "streamUrl": "https://streaming.hotmixradio.fr/hotmix-happy-en-mp3",
+      "faviconUrl": "https://static-media.streema.com/media/cache/6e/fd/6efdda12fbb4d24a94dca5934d802a81.png",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
       "id": "rm:hotmix-reggae",
       "name": "Hotmix - Reggae",
       "country": "FR",
@@ -3127,16 +3227,6 @@
       "name": "IAradio Pop Rock",
       "country": "FR",
       "streamUrl": "https://iaradiopoprock.ice.infomaniak.ch/iaradiopoprock-128.mp3",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=iaradio.eu&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:iaradio-rap",
-      "name": "IAradio Rap",
-      "country": "FR",
-      "streamUrl": "https://iaradiorap.ice.infomaniak.ch/iaradiorap-128.mp3",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=iaradio.eu&sz=128",
       "genre": "",
       "bitrate": 0,
@@ -5183,46 +5273,6 @@
       "codec": ""
     },
     {
-      "id": "rm:open-sky",
-      "name": "Open Sky",
-      "country": "FR",
-      "streamUrl": "https://audio.opensky.radio:8082/stream",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=opensky.radio&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:open-sky-128kbps-mp3-hd",
-      "name": "Open Sky (128kbps mp3, \"HD",
-      "country": "FR",
-      "streamUrl": "https://audio.opensky.radio:8082/stream128",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=opensky.radio&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:open-sky-96kbps-mp3-low",
-      "name": "Open Sky (96kbps mp3, \"low",
-      "country": "FR",
-      "streamUrl": "https://audio.opensky.radio:8082/stream96",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=opensky.radio&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:opensky-flac-868kb",
-      "name": "Opensky (flac)868kb",
-      "country": "FR",
-      "streamUrl": "https://audio.opensky.radio:8082/flac?_res_tag_=audio",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=opensky.radio&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:ouifm",
       "name": "OUI FM",
       "country": "FR",
@@ -6203,16 +6253,6 @@
       "codec": ""
     },
     {
-      "id": "rm:radio-dynamo",
-      "name": "Radio Dynamo",
-      "country": "FR",
-      "streamUrl": "https://dynamo.ice.infomaniak.ch/dynamo.aac",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=radiodynamo.org&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:radio-echo-des-choucas-rec",
       "name": "Radio Echo des Choucas (REC",
       "country": "FR",
@@ -6488,16 +6528,6 @@
       "country": "FR",
       "streamUrl": "https://s64.radiolize.com/radio/8090/radio.mp3",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=didierdeplaige.com&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:radio-isa-gold",
-      "name": "Radio ISA - Gold",
-      "country": "FR",
-      "streamUrl": "https://radioisa-dab-gold.ice.infomaniak.ch/radioisa-dab-gold-48.aac",
-      "faviconUrl": "https://static-media.streema.com/media/cache/3c/3b/3c3bc2bb1330ea675244317a0ff14a95.png",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -8208,6 +8238,26 @@
       "country": "FR",
       "streamUrl": "https://us2.amfmph.com:2199/tunein/rmnbacolod-stream.pls",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=rmn.bzh&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:rock-folk-rock-n-folk",
+      "name": "Rock & Folk (rock n folk",
+      "country": "FR",
+      "streamUrl": "https://rockfolk.ice.infomaniak.ch/rockfolk.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=rocknfolk.com&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:rock-folk-radio",
+      "name": "Rock&Folk Radio",
+      "country": "FR",
+      "streamUrl": "https://rockfolk.ice.infomaniak.ch/rockfolk.mp3?t=1641651522250",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=rocknfolk.com&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
