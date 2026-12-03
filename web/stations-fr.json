@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T22:23:15.685Z",
+  "generatedAt": "2026-12-03T03:33:38.891Z",
   "stations": [
     {
       "id": "rm:1-splash-jazz",
@@ -177,16 +177,6 @@
       "name": "Africa Radio Mandingue Webradio",
       "country": "FR",
       "streamUrl": "https://webradio1.ice.infomaniak.ch/webradio2-128.mp3",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=africaradio.com&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:africa-radio-manu-dibango-webradio",
-      "name": "Africa Radio Manu Dibango Webradio",
-      "country": "FR",
-      "streamUrl": "https://webradio7.ice.infomaniak.ch/webradio7-128.mp3",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=africaradio.com&sz=128",
       "genre": "",
       "bitrate": 0,
@@ -2773,6 +2763,16 @@
       "codec": ""
     },
     {
+      "id": "rm:globule-radio",
+      "name": "Globule Radio",
+      "country": "FR",
+      "streamUrl": "https://905.ice.infomaniak.ch/905-128.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=globule.chamonix.radio&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
       "id": "rm:graffiti-urban-radio",
       "name": "Graffiti Urban Radio",
       "country": "FR",
@@ -4773,6 +4773,16 @@
       "codec": ""
     },
     {
+      "id": "rm:nia-pacifique",
+      "name": "NIA Pacifique",
+      "country": "FR",
+      "streamUrl": "https://radio.nia.nc/radio/8000/pacific-hq-stream.aac?1734100041",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=nia.nc&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
       "id": "rm:nolife-radio",
       "name": "NoLife Radio",
       "country": "FR",
@@ -5258,6 +5268,46 @@
       "country": "FR",
       "streamUrl": "https://ola-radio.radiocult.fm/stream",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=olaradio.fr&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:open-sky",
+      "name": "Open Sky",
+      "country": "FR",
+      "streamUrl": "https://audio.opensky.radio:8082/stream",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=opensky.radio&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:open-sky-128kbps-mp3-hd",
+      "name": "Open Sky (128kbps mp3, \"HD",
+      "country": "FR",
+      "streamUrl": "https://audio.opensky.radio:8082/stream128",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=opensky.radio&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:open-sky-96kbps-mp3-low",
+      "name": "Open Sky (96kbps mp3, \"low",
+      "country": "FR",
+      "streamUrl": "https://audio.opensky.radio:8082/stream96",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=opensky.radio&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:opensky-flac-868kb",
+      "name": "Opensky (flac)868kb",
+      "country": "FR",
+      "streamUrl": "https://audio.opensky.radio:8082/flac?_res_tag_=audio",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=opensky.radio&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -6533,16 +6583,6 @@
       "codec": ""
     },
     {
-      "id": "rm:radio-isa-gold",
-      "name": "Radio ISA - Gold",
-      "country": "FR",
-      "streamUrl": "https://radioisa-dab-gold.ice.infomaniak.ch/radioisa-dab-gold-48.aac",
-      "faviconUrl": "https://static-media.streema.com/media/cache/3c/3b/3c3bc2bb1330ea675244317a0ff14a95.png",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:radio-istj",
       "name": "Radio ISTJ",
       "country": "FR",
@@ -7133,16 +7173,6 @@
       "codec": ""
     },
     {
-      "id": "rm:radio-scarpe-sensee",
-      "name": "Radio Scarpe Sensée",
-      "country": "FR",
-      "streamUrl": "https://radioscarpe.ice.infomaniak.ch/radioscarpe-128.mp3",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=radioscarpesensee.com&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:radio-scoop-bourg",
       "name": "Radio SCOOP - Bourg",
       "country": "FR",
@@ -7627,6 +7657,16 @@
       "name": "RCF",
       "country": "FR",
       "streamUrl": "https://radiola.me/radio/8040/stream",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=rcf.fr&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:rcf-occitanie",
+      "name": "RCF Occitanie",
+      "country": "FR",
+      "streamUrl": "https://rcf.streamakaci.com/rcfoccitanie.mp3",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=rcf.fr&sz=128",
       "genre": "",
       "bitrate": 0,
@@ -8228,26 +8268,6 @@
       "country": "FR",
       "streamUrl": "https://us2.amfmph.com:2199/tunein/rmnbacolod-stream.pls",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=rmn.bzh&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:rock-folk-rock-n-folk",
-      "name": "Rock & Folk (rock n folk",
-      "country": "FR",
-      "streamUrl": "https://rockfolk.ice.infomaniak.ch/rockfolk.mp3",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=rocknfolk.com&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:rock-folk-radio",
-      "name": "Rock&Folk Radio",
-      "country": "FR",
-      "streamUrl": "https://rockfolk.ice.infomaniak.ch/rockfolk.mp3?t=1641651522250",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=rocknfolk.com&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
