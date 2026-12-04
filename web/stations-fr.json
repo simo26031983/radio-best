@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T03:33:38.891Z",
+  "generatedAt": "2026-12-04T05:03:09.658Z",
   "stations": [
     {
       "id": "rm:1-splash-jazz",
@@ -2833,16 +2833,6 @@
       "codec": ""
     },
     {
-      "id": "rm:gwoka-radio",
-      "name": "Gwoka Radio",
-      "country": "FR",
-      "streamUrl": "https://ecmanager2.pro-fhi.net:1650/;",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=karibshebdo.info&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:h2o-lac-d-annecy",
       "name": "H2O Lac d'Annecy",
       "country": "FR",
@@ -4663,16 +4653,6 @@
       "codec": ""
     },
     {
-      "id": "rm:mohammed-ayyub",
-      "name": "mohammed ayyub",
-      "country": "FR",
-      "streamUrl": "https://qurango.net/radio/mohammed_ayyub",
-      "faviconUrl": "",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:mon-petit-france-inter",
       "name": "Mon Petit France Inter",
       "country": "FR",
@@ -4688,16 +4668,6 @@
       "country": "FR",
       "streamUrl": "https://stream.radiofrance.fr/monpetitfranceinter/monpetitfranceinter_hifi.m3u8?id=radiofrance",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=radiofrance.fr&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:mona-fm-plus-de-fiesta",
-      "name": "Mona FM Plus De Fiesta",
-      "country": "FR",
-      "streamUrl": "https://www.radioking.com/play/mona-fm-plus-de-fiesta",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=monafm.fr&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -6133,16 +6103,6 @@
       "codec": ""
     },
     {
-      "id": "rm:radio-ciel-bleu-107-1-fm",
-      "name": "Radio Ciel Bleu",
-      "country": "FR",
-      "streamUrl": "https://radiocielbleu.ice.infomaniak.ch/radiocielbleu.mp3",
-      "faviconUrl": "https://static-media.streema.com/media/cache/73/ae/73aee92091d8d5f12bb7fdeab485ece6.png",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:radio-clapas-culture-citoyennete-93-5-mo",
       "name": "Radio Clapas - Culture & Citoyenneté - 93.5 Montpellier",
       "country": "FR",
@@ -6288,16 +6248,6 @@
       "country": "FR",
       "streamUrl": "https://flux.radiody10.com/fallback.m3u",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=radiody10.com&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:radio-dynamo",
-      "name": "Radio Dynamo",
-      "country": "FR",
-      "streamUrl": "https://dynamo.ice.infomaniak.ch/dynamo.aac",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=radiodynamo.org&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -6583,6 +6533,16 @@
       "codec": ""
     },
     {
+      "id": "rm:radio-isa-gold",
+      "name": "Radio ISA - Gold",
+      "country": "FR",
+      "streamUrl": "https://radioisa-dab-gold.ice.infomaniak.ch/radioisa-dab-gold-48.aac",
+      "faviconUrl": "https://static-media.streema.com/media/cache/3c/3b/3c3bc2bb1330ea675244317a0ff14a95.png",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
       "id": "rm:radio-istj",
       "name": "Radio ISTJ",
       "country": "FR",
@@ -6758,16 +6718,6 @@
       "country": "FR",
       "streamUrl": "https://stream.ferarock.org:8020/radio-mega",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=radio-mega.com&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:radio-melodielsass",
-      "name": "Radio MélodiElsass",
-      "country": "FR",
-      "streamUrl": "https://listen.radioking.com/radio/496906/stream/554008",
-      "faviconUrl": "https://static-media.streema.com/media/cache/db/d2/dbd23e5da219cc97e27c1b5c8410bdd6.png",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -7173,6 +7123,16 @@
       "codec": ""
     },
     {
+      "id": "rm:radio-scarpe-sensee",
+      "name": "Radio Scarpe Sensée",
+      "country": "FR",
+      "streamUrl": "https://radioscarpe.ice.infomaniak.ch/radioscarpe-128.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=radioscarpesensee.com&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
       "id": "rm:radio-scoop-bourg",
       "name": "Radio SCOOP - Bourg",
       "country": "FR",
@@ -7308,16 +7268,6 @@
       "country": "FR",
       "streamUrl": "https://www.radioking.com/play/radio-stonewall",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=radiostonewall.com&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:radio-sud-besancon",
-      "name": "Radio Sud Besançon",
-      "country": "FR",
-      "streamUrl": "https://radiosudbesancon.ice.infomaniak.ch/radiosudbesancon-128.mp3",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=radiosud.net&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -8268,6 +8218,26 @@
       "country": "FR",
       "streamUrl": "https://us2.amfmph.com:2199/tunein/rmnbacolod-stream.pls",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=rmn.bzh&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:rock-folk-rock-n-folk",
+      "name": "Rock & Folk (rock n folk",
+      "country": "FR",
+      "streamUrl": "https://rockfolk.ice.infomaniak.ch/rockfolk.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=rocknfolk.com&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:rock-folk-radio",
+      "name": "Rock&Folk Radio",
+      "country": "FR",
+      "streamUrl": "https://rockfolk.ice.infomaniak.ch/rockfolk.mp3?t=1641651522250",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=rocknfolk.com&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""

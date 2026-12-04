@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T03:33:38.891Z",
+  "generatedAt": "2026-12-04T05:03:09.658Z",
   "stations": [
     {
       "id": "rm:alpha-radio-3",
@@ -368,16 +368,6 @@
       "country": "MA",
       "streamUrl": "https://uradio-aac.ice.infomaniak.ch/uradio.aac",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=uradio.ma&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:yabiladi-amazigh",
-      "name": "Yabiladi Amazigh",
-      "country": "MA",
-      "streamUrl": "https://radio.yabiladi.com:9002/;stream.mp3",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=yabiladi.com&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
