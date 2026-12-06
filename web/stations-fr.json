@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T13:07:03.709Z",
+  "generatedAt": "2026-12-06T13:04:13.922Z",
   "stations": [
     {
       "id": "rm:1-splash-jazz",
@@ -183,6 +183,16 @@
       "codec": ""
     },
     {
+      "id": "rm:africa-radio-manu-dibango-webradio",
+      "name": "Africa Radio Manu Dibango Webradio",
+      "country": "FR",
+      "streamUrl": "https://webradio7.ice.infomaniak.ch/webradio7-128.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=africaradio.com&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
       "id": "rm:africa-radio-naija-webradio",
       "name": "Africa Radio Naija Webradio",
       "country": "FR",
@@ -218,6 +228,16 @@
       "country": "FR",
       "streamUrl": "https://webradio6.ice.infomaniak.ch/webradio6-128.mp3",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=africaradio.com&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:agora-cote-d-azur",
+      "name": "AGORA CÔTE D’AZUR",
+      "country": "FR",
+      "streamUrl": "https://agoracotedazur.ice.infomaniak.ch/agoracotedazur.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=agoracotedazur.fr&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -1973,16 +1993,6 @@
       "codec": ""
     },
     {
-      "id": "rm:flor-fm-mulhouse",
-      "name": "Flor FM - Mulhouse",
-      "country": "FR",
-      "streamUrl": "https://florfm.ice.infomaniak.ch/webmulhouse.mp3",
-      "faviconUrl": "https://static-media.streema.com/media/cache/43/32/4332d7ede210cb044bda78451f2159db.png",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:fly-foot-selecta",
       "name": "Fly Foot Selecta",
       "country": "FR",
@@ -2368,16 +2378,6 @@
       "country": "FR",
       "streamUrl": "https://live.aurafm.org/Frequence7",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=frequence7.net&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:frequence-des-loisirs-100-4",
-      "name": "Fréquence Des Loisirs 100.4",
-      "country": "FR",
-      "streamUrl": "https://hosting.studioradiomedia.fr:1215/stream",
-      "faviconUrl": "https://static-media.streema.com/media/cache/33/d7/33d7e58838c6c07b6d9f785d1d21c301.jpg",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -3983,16 +3983,6 @@
       "codec": ""
     },
     {
-      "id": "rm:le-son-parisien-aac",
-      "name": "Le Son Parisien (aac",
-      "country": "FR",
-      "streamUrl": "https://www.lesonparisien.com/stream/aac.m3u",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=lesonparisien.com&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:le-village-pop",
       "name": "Le village pop",
       "country": "FR",
@@ -4448,6 +4438,16 @@
       "country": "FR",
       "streamUrl": "https://stream.laut.fm/mathis-fm-le-meilleur-radio",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=laut.fm&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:maurice-radio-libre",
+      "name": "Maurice Radio Libre",
+      "country": "FR",
+      "streamUrl": "https://radio.mauriceradiolibre.com/",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=mauriceradiolibre.com&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -6083,6 +6083,16 @@
       "codec": ""
     },
     {
+      "id": "rm:radio-ciel-bleu-107-1-fm",
+      "name": "Radio Ciel Bleu",
+      "country": "FR",
+      "streamUrl": "https://radiocielbleu.ice.infomaniak.ch/radiocielbleu.mp3",
+      "faviconUrl": "https://static-media.streema.com/media/cache/73/ae/73aee92091d8d5f12bb7fdeab485ece6.png",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
       "id": "rm:radio-clapas-culture-citoyennete-93-5-mo",
       "name": "Radio Clapas - Culture & Citoyenneté - 93.5 Montpellier",
       "country": "FR",
@@ -7113,6 +7123,16 @@
       "codec": ""
     },
     {
+      "id": "rm:radio-scarpe-sensee",
+      "name": "Radio Scarpe Sensée",
+      "country": "FR",
+      "streamUrl": "https://radioscarpe.ice.infomaniak.ch/radioscarpe-128.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=radioscarpesensee.com&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
       "id": "rm:radio-scoop-bourg",
       "name": "Radio SCOOP - Bourg",
       "country": "FR",
@@ -7378,16 +7398,6 @@
       "country": "FR",
       "streamUrl": "https://stream3.vestaradio.com/RADIOVALDOR?nocache=34033",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=radiovaldor.com&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:radio-vallee-bergerac",
-      "name": "Radio Vallée Bergerac",
-      "country": "FR",
-      "streamUrl": "https://hosting.studioradiomedia.fr:1755/stream",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=rvb-radio.fr&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
