@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T13:04:13.922Z",
+  "generatedAt": "2026-12-07T14:54:48.952Z",
   "stations": [
     {
       "id": "rm:1-splash-jazz",
@@ -1223,16 +1223,6 @@
       "codec": ""
     },
     {
-      "id": "rm:couleursjazz",
-      "name": "CouleursJAZZ",
-      "country": "FR",
-      "streamUrl": "https://listen.radioking.com/radio/127546/stream/167344",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=couleursjazz.fr&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:cpc-scene-radio",
       "name": "CPC Scene Radio",
       "country": "FR",
@@ -1988,6 +1978,16 @@
       "country": "FR",
       "streamUrl": "https://stream.radiofrance.fr/fipsacrefrancais/fipsacrefrancais.m3u8?id=radiofrance",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=radiofrance.fr&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:flor-fm-mulhouse",
+      "name": "Flor FM - Mulhouse",
+      "country": "FR",
+      "streamUrl": "https://florfm.ice.infomaniak.ch/webmulhouse.mp3",
+      "faviconUrl": "https://static-media.streema.com/media/cache/43/32/4332d7ede210cb044bda78451f2159db.png",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -3977,6 +3977,16 @@
       "name": "Le Son Parisien",
       "country": "FR",
       "streamUrl": "https://stream.lesonparisien.com/hi.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=lesonparisien.com&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:le-son-parisien-aac",
+      "name": "Le Son Parisien (aac",
+      "country": "FR",
+      "streamUrl": "https://www.lesonparisien.com/stream/aac.m3u",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=lesonparisien.com&sz=128",
       "genre": "",
       "bitrate": 0,
@@ -7403,6 +7413,16 @@
       "codec": ""
     },
     {
+      "id": "rm:radio-vallee-bergerac",
+      "name": "Radio Vallée Bergerac",
+      "country": "FR",
+      "streamUrl": "https://hosting.studioradiomedia.fr:1755/stream",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=rvb-radio.fr&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
       "id": "rm:radio-valois-multien",
       "name": "Radio Valois Multien",
       "country": "FR",
@@ -7687,16 +7707,6 @@
       "name": "Reccord Latina",
       "country": "FR",
       "streamUrl": "https://radiorecord.hostingradio.ru/latina96.aacp",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=radiosweb.karibshebdo.info&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:reccord-reggae",
-      "name": "Reccord Reggae",
-      "country": "FR",
-      "streamUrl": "https://radiorecord.hostingradio.ru/reggae96.aacp",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=radiosweb.karibshebdo.info&sz=128",
       "genre": "",
       "bitrate": 0,
