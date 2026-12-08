@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T14:54:48.952Z",
+  "generatedAt": "2026-12-08T15:17:27.964Z",
   "stations": [
     {
       "id": "rm:alpha-radio-3",
@@ -368,16 +368,6 @@
       "country": "MA",
       "streamUrl": "https://uradio-aac.ice.infomaniak.ch/uradio.aac",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=uradio.ma&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:yabiladi-chaabi",
-      "name": "Yabiladi Chaabi",
-      "country": "MA",
-      "streamUrl": "https://radio.yabiladi.com:8102/;stream.mp3",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=yabiladi.com&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""

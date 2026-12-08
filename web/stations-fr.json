@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T14:54:48.952Z",
+  "generatedAt": "2026-12-08T15:17:27.964Z",
   "stations": [
     {
       "id": "rm:1-splash-jazz",
@@ -228,16 +228,6 @@
       "country": "FR",
       "streamUrl": "https://webradio6.ice.infomaniak.ch/webradio6-128.mp3",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=africaradio.com&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:agora-cote-d-azur",
-      "name": "AGORA CÔTE D’AZUR",
-      "country": "FR",
-      "streamUrl": "https://agoracotedazur.ice.infomaniak.ch/agoracotedazur.mp3",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=agoracotedazur.fr&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -1223,6 +1213,16 @@
       "codec": ""
     },
     {
+      "id": "rm:couleursjazz",
+      "name": "CouleursJAZZ",
+      "country": "FR",
+      "streamUrl": "https://listen.radioking.com/radio/127546/stream/167344",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=couleursjazz.fr&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
       "id": "rm:cpc-scene-radio",
       "name": "CPC Scene Radio",
       "country": "FR",
@@ -1983,16 +1983,6 @@
       "codec": ""
     },
     {
-      "id": "rm:flor-fm-mulhouse",
-      "name": "Flor FM - Mulhouse",
-      "country": "FR",
-      "streamUrl": "https://florfm.ice.infomaniak.ch/webmulhouse.mp3",
-      "faviconUrl": "https://static-media.streema.com/media/cache/43/32/4332d7ede210cb044bda78451f2159db.png",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:fly-foot-selecta",
       "name": "Fly Foot Selecta",
       "country": "FR",
@@ -2378,6 +2368,16 @@
       "country": "FR",
       "streamUrl": "https://live.aurafm.org/Frequence7",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=frequence7.net&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:frequence-des-loisirs-100-4",
+      "name": "Fréquence Des Loisirs 100.4",
+      "country": "FR",
+      "streamUrl": "https://hosting.studioradiomedia.fr:1215/stream",
+      "faviconUrl": "https://static-media.streema.com/media/cache/33/d7/33d7e58838c6c07b6d9f785d1d21c301.jpg",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -6363,16 +6363,6 @@
       "codec": ""
     },
     {
-      "id": "rm:radio-fil-de-l-eau",
-      "name": "Radio Fil de l'eau",
-      "country": "FR",
-      "streamUrl": "https://hosting.studioradiomedia.fr:2495/stream",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=radiofildeleau.fr&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:radio-fmr",
       "name": "Radio FMR",
       "country": "FR",
@@ -7707,6 +7697,16 @@
       "name": "Reccord Latina",
       "country": "FR",
       "streamUrl": "https://radiorecord.hostingradio.ru/latina96.aacp",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=radiosweb.karibshebdo.info&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:reccord-reggae",
+      "name": "Reccord Reggae",
+      "country": "FR",
+      "streamUrl": "https://radiorecord.hostingradio.ru/reggae96.aacp",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=radiosweb.karibshebdo.info&sz=128",
       "genre": "",
       "bitrate": 0,
