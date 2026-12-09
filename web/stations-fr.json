@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T15:17:27.964Z",
+  "generatedAt": "2026-12-09T17:44:26.955Z",
   "stations": [
     {
       "id": "rm:1-splash-jazz",
@@ -228,6 +228,16 @@
       "country": "FR",
       "streamUrl": "https://webradio6.ice.infomaniak.ch/webradio6-128.mp3",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=africaradio.com&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:agora-cote-d-azur",
+      "name": "AGORA CÔTE D’AZUR",
+      "country": "FR",
+      "streamUrl": "https://agoracotedazur.ice.infomaniak.ch/agoracotedazur.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=agoracotedazur.fr&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -1983,6 +1993,16 @@
       "codec": ""
     },
     {
+      "id": "rm:flor-fm-mulhouse",
+      "name": "Flor FM - Mulhouse",
+      "country": "FR",
+      "streamUrl": "https://florfm.ice.infomaniak.ch/webmulhouse.mp3",
+      "faviconUrl": "https://static-media.streema.com/media/cache/43/32/4332d7ede210cb044bda78451f2159db.png",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
       "id": "rm:fly-foot-selecta",
       "name": "Fly Foot Selecta",
       "country": "FR",
@@ -1998,16 +2018,6 @@
       "country": "FR",
       "streamUrl": "https://listen.radioking.com/radio/467555/stream/523739",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=fm80.fr&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:fm43",
-      "name": "FM43",
-      "country": "FR",
-      "streamUrl": "https://fm43.ice.infomaniak.ch/fm43-64.aac",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=radiofm43.org&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -4643,6 +4653,16 @@
       "codec": ""
     },
     {
+      "id": "rm:modular-station",
+      "name": "Modular-Station",
+      "country": "FR",
+      "streamUrl": "https://broadcast.modular-station.com/radio/8000/radio.aac",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=modular-station.com&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
       "id": "rm:mon-petit-france-inter",
       "name": "Mon Petit France Inter",
       "country": "FR",
@@ -5633,16 +5653,6 @@
       "codec": ""
     },
     {
-      "id": "rm:prune",
-      "name": "Prune",
-      "country": "FR",
-      "streamUrl": "https://www.prun.net/stream/",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=prun.net&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:public-health-radio-espanol",
       "name": "Public Health Radio Espanol",
       "country": "FR",
@@ -6253,16 +6263,6 @@
       "codec": ""
     },
     {
-      "id": "rm:radio-dynamo",
-      "name": "Radio Dynamo",
-      "country": "FR",
-      "streamUrl": "https://dynamo.ice.infomaniak.ch/dynamo.aac",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=radiodynamo.org&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:radio-echo-des-choucas-rec",
       "name": "Radio Echo des Choucas (REC",
       "country": "FR",
@@ -6368,16 +6368,6 @@
       "country": "FR",
       "streamUrl": "https://www.radiofmr.com/listen.pls",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=radiofmr.com&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:rfi-monde-2",
-      "name": "Radio France Internationale (RFI",
-      "country": "FR",
-      "streamUrl": "https://rfimonde64k.ice.infomaniak.ch/rfimonde-64.mp3",
-      "faviconUrl": "https://static-media.streema.com/media/cache/60/d3/60d3de2549dc9a15049922301ec700c0.jpg",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -7513,16 +7503,6 @@
       "codec": ""
     },
     {
-      "id": "rm:radiogospel",
-      "name": "RadioGospel",
-      "country": "FR",
-      "streamUrl": "https://d3m456gauclwb5.cloudfront.net/radiogospel_high",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=radiogospel.fr&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:radios-libres-en-perigord-rlp102-3-aac-6",
       "name": "Radios Libres en Perigord - RLP102.3 - AAC+ 64",
       "country": "FR",
@@ -7903,30 +7883,10 @@
       "codec": ""
     },
     {
-      "id": "rm:rfi-monde",
-      "name": "RFI Monde",
-      "country": "FR",
-      "streamUrl": "https://rfiafrique64k.ice.infomaniak.ch/rfimonde-64.mp3",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=karibshebdo.info&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:rfi-portugais",
       "name": "RFI Portugais",
       "country": "FR",
       "streamUrl": "https://rfienportugais64k.ice.infomaniak.ch/rfienportugais-64.mp3",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=rfi.fr&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:rfi-russia",
-      "name": "RFI Russia",
-      "country": "FR",
-      "streamUrl": "https://rfiukraine.ice.infomaniak.ch/rfiukraine-96.mp3",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=rfi.fr&sz=128",
       "genre": "",
       "bitrate": 0,
@@ -8918,16 +8878,6 @@
       "country": "FR",
       "streamUrl": "https://manager10.streamradio.fr:1555/stream",
       "faviconUrl": "https://static-media.streema.com/media/cache/58/70/58700b7b4c8df7d41c0ceda07c56df79.jpg",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:veronica-60-s-70-s",
-      "name": "Veronica 60's & 70's",
-      "country": "FR",
-      "streamUrl": "https://eu1.fastcast4u.com/proxy/veronica?mp=/1",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=veronica.atspace.eu&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
