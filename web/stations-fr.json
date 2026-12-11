@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T19:23:36.521Z",
+  "generatedAt": "2026-12-11T20:36:36.994Z",
   "stations": [
     {
       "id": "rm:1-splash-jazz",
@@ -177,16 +177,6 @@
       "name": "Africa Radio Mandingue Webradio",
       "country": "FR",
       "streamUrl": "https://webradio1.ice.infomaniak.ch/webradio2-128.mp3",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=africaradio.com&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:africa-radio-manu-dibango-webradio",
-      "name": "Africa Radio Manu Dibango Webradio",
-      "country": "FR",
-      "streamUrl": "https://webradio7.ice.infomaniak.ch/webradio7-128.mp3",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=africaradio.com&sz=128",
       "genre": "",
       "bitrate": 0,
@@ -1193,16 +1183,6 @@
       "codec": ""
     },
     {
-      "id": "rm:cool-radio-france",
-      "name": "COOL RADIO FRANCE",
-      "country": "FR",
-      "streamUrl": "https://cool-radio.fr/listen/coolradio/radio.mp3",
-      "faviconUrl": "https://static-media.streema.com/media/cache/81/36/8136112be1f2217ef7bab38c3540e3b7.jpg",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:cote-sud-fm",
       "name": "COTE SUD FM",
       "country": "FR",
@@ -1528,6 +1508,16 @@
       "country": "FR",
       "streamUrl": "https://str0.creacast.com/estfm1",
       "faviconUrl": "https://static-media.streema.com/media/cache/4f/de/4fde6189890a485e919c559cd91e57e5.jpg",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:euradio",
+      "name": "EURadio",
+      "country": "FR",
+      "streamUrl": "https://euradio.fr/stream/",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=euradio.fr&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -1978,6 +1968,16 @@
       "country": "FR",
       "streamUrl": "https://stream.radiofrance.fr/fipsacrefrancais/fipsacrefrancais.m3u8?id=radiofrance",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=radiofrance.fr&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:flor-fm-mulhouse",
+      "name": "Flor FM - Mulhouse",
+      "country": "FR",
+      "streamUrl": "https://florfm.ice.infomaniak.ch/webmulhouse.mp3",
+      "faviconUrl": "https://static-media.streema.com/media/cache/43/32/4332d7ede210cb044bda78451f2159db.png",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -2753,16 +2753,6 @@
       "codec": ""
     },
     {
-      "id": "rm:globule-radio",
-      "name": "Globule Radio",
-      "country": "FR",
-      "streamUrl": "https://905.ice.infomaniak.ch/905-128.mp3",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=globule.chamonix.radio&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:graffiti-urban-radio",
       "name": "Graffiti Urban Radio",
       "country": "FR",
@@ -3103,6 +3093,26 @@
       "codec": ""
     },
     {
+      "id": "rm:iaradio-classique",
+      "name": "IAradio Classique",
+      "country": "FR",
+      "streamUrl": "https://iaradioclassique.ice.infomaniak.ch/iaradioclassique-128.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=iaradio.eu&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:iaradio-dance-house",
+      "name": "IAradio Dance House",
+      "country": "FR",
+      "streamUrl": "https://iaradiodance.ice.infomaniak.ch/iaradiodance-128.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=iaradio.eu&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
       "id": "rm:iaradio-disco-funk",
       "name": "IAradio Disco Funk",
       "country": "FR",
@@ -3167,6 +3177,26 @@
       "name": "IAradio Opéra",
       "country": "FR",
       "streamUrl": "https://iaradioopera.ice.infomaniak.ch/iaradioopera-128.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=iaradio.eu&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:iaradio-pop-rock",
+      "name": "IAradio Pop Rock",
+      "country": "FR",
+      "streamUrl": "https://iaradiopoprock.ice.infomaniak.ch/iaradiopoprock-128.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=iaradio.eu&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:iaradio-rap",
+      "name": "IAradio Rap",
+      "country": "FR",
+      "streamUrl": "https://iaradiorap.ice.infomaniak.ch/iaradiorap-128.mp3",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=iaradio.eu&sz=128",
       "genre": "",
       "bitrate": 0,
@@ -4393,16 +4423,6 @@
       "codec": ""
     },
     {
-      "id": "rm:mathis-fm",
-      "name": "MATHIS FM",
-      "country": "FR",
-      "streamUrl": "https://stream.laut.fm/mathis-fm-le-meilleur-radio",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=laut.fm&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:maurice-radio-libre",
       "name": "Maurice Radio Libre",
       "country": "FR",
@@ -5613,16 +5633,6 @@
       "codec": ""
     },
     {
-      "id": "rm:public-health-radio-portugues",
-      "name": "Public Health Radio Portugues",
-      "country": "FR",
-      "streamUrl": "https://publichealthradiopt.ice.infomaniak.ch/publichealthradiopt-128.mp3",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=publicsante.com&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:public-sante-detente",
       "name": "Public Sante Detente",
       "country": "FR",
@@ -6198,16 +6208,6 @@
       "country": "FR",
       "streamUrl": "https://flux.radiody10.com/fallback.m3u",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=radiody10.com&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:radio-dynamo",
-      "name": "Radio Dynamo",
-      "country": "FR",
-      "streamUrl": "https://dynamo.ice.infomaniak.ch/dynamo.aac",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=radiodynamo.org&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -7553,16 +7553,6 @@
       "codec": ""
     },
     {
-      "id": "rm:rcb-radio",
-      "name": "RCB Radio",
-      "country": "FR",
-      "streamUrl": "https://rcbradio.ice.infomaniak.ch/rcbradio.aac",
-      "faviconUrl": "https://static-media.streema.com/media/cache/29/54/295433230f3c0183e72716808290fb51.jpg",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:rcf",
       "name": "RCF",
       "country": "FR",
@@ -8346,7 +8336,7 @@
       "id": "rm:rvr",
       "name": "RVR",
       "country": "FR",
-      "streamUrl": "https://italymusic.stream.laut.fm/italymusic?t302=2025-02-25_22-42-40&uuid=9befc61c-117b-4108-b8da-60675b605924",
+      "streamUrl": "https://live.aurafm.org:7443/rvr-tarareplata",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=rvrradio.fr&sz=128",
       "genre": "",
       "bitrate": 0,
@@ -9033,16 +9023,6 @@
       "codec": ""
     },
     {
-      "id": "rm:weihnachtstraum",
-      "name": "Weihnachtstraum",
-      "country": "FR",
-      "streamUrl": "https://stream.laut.fm/weihnachtstraum",
-      "faviconUrl": "https://static-media.streema.com/media/cache/f3/c9/f3c93ca3b526dcae4f6b2c7cda458e2c.jpg",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:wit-fm",
       "name": "Wit FM",
       "country": "FR",
@@ -9098,16 +9078,6 @@
       "country": "FR",
       "streamUrl": "https://yumicoradio.net/stream",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=yumicoradio.net&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:zone-mix",
-      "name": "Zone Mix",
-      "country": "FR",
-      "streamUrl": "https://zone-mix.stream.laut.fm/zone-mix?t302=2018-02-12_08-42-17&uuid=960992d8-7019-468f-8628-5cec46e9fa42",
-      "faviconUrl": "",
       "genre": "",
       "bitrate": 0,
       "codec": ""
