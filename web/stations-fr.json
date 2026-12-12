@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T20:36:36.994Z",
+  "generatedAt": "2026-12-12T19:24:04.371Z",
   "stations": [
     {
       "id": "rm:1-splash-jazz",
@@ -84,6 +84,16 @@
     },
     {
       "id": "rm:abc-lounge-radio",
+      "name": "ABC Lounge Radio",
+      "country": "FR",
+      "streamUrl": "https://cast1.asurahosting.com/proxy/julien/stream",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=abc-lounge.com&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:abc-lounge-radio-2",
       "name": "ABC LOUNGE Webradio",
       "country": "FR",
       "streamUrl": "https://str1.openstream.co/589",
@@ -177,6 +187,16 @@
       "name": "Africa Radio Mandingue Webradio",
       "country": "FR",
       "streamUrl": "https://webradio1.ice.infomaniak.ch/webradio2-128.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=africaradio.com&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:africa-radio-manu-dibango-webradio",
+      "name": "Africa Radio Manu Dibango Webradio",
+      "country": "FR",
+      "streamUrl": "https://webradio7.ice.infomaniak.ch/webradio7-128.mp3",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=africaradio.com&sz=128",
       "genre": "",
       "bitrate": 0,
@@ -1183,6 +1203,16 @@
       "codec": ""
     },
     {
+      "id": "rm:cool-radio-france",
+      "name": "COOL RADIO FRANCE",
+      "country": "FR",
+      "streamUrl": "https://cool-radio.fr/listen/coolradio/radio.mp3",
+      "faviconUrl": "https://static-media.streema.com/media/cache/81/36/8136112be1f2217ef7bab38c3540e3b7.jpg",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
       "id": "rm:cote-sud-fm",
       "name": "COTE SUD FM",
       "country": "FR",
@@ -2003,16 +2033,6 @@
       "codec": ""
     },
     {
-      "id": "rm:fm43",
-      "name": "FM43",
-      "country": "FR",
-      "streamUrl": "https://fm43.ice.infomaniak.ch/fm43-64.aac",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=radiofm43.org&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:forum-maine-et-loire",
       "name": "Forum Maine et Loire",
       "country": "FR",
@@ -2358,16 +2378,6 @@
       "country": "FR",
       "streamUrl": "https://frequence3.net-radio.fr/frequence3world.flac",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=frequence3.com&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:frequence-7",
-      "name": "Fréquence 7",
-      "country": "FR",
-      "streamUrl": "https://live.aurafm.org/Frequence7",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=frequence7.net&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -2748,6 +2758,16 @@
       "country": "FR",
       "streamUrl": "https://scoopgirls.ice.infomaniak.ch/radioscoop-girls-64.aac",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=radioscoop.com&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:globule-radio",
+      "name": "Globule Radio",
+      "country": "FR",
+      "streamUrl": "https://905.ice.infomaniak.ch/905-128.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=globule.chamonix.radio&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -4423,6 +4443,16 @@
       "codec": ""
     },
     {
+      "id": "rm:mathis-fm",
+      "name": "MATHIS FM",
+      "country": "FR",
+      "streamUrl": "https://stream.laut.fm/mathis-fm-le-meilleur-radio",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=laut.fm&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
       "id": "rm:maurice-radio-libre",
       "name": "Maurice Radio Libre",
       "country": "FR",
@@ -5633,6 +5663,16 @@
       "codec": ""
     },
     {
+      "id": "rm:public-health-radio-portugues",
+      "name": "Public Health Radio Portugues",
+      "country": "FR",
+      "streamUrl": "https://publichealthradiopt.ice.infomaniak.ch/publichealthradiopt-128.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=publicsante.com&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
       "id": "rm:public-sante-detente",
       "name": "Public Sante Detente",
       "country": "FR",
@@ -6053,16 +6093,6 @@
       "codec": ""
     },
     {
-      "id": "rm:radio-ciel-bleu-107-1-fm",
-      "name": "Radio Ciel Bleu",
-      "country": "FR",
-      "streamUrl": "https://radiocielbleu.ice.infomaniak.ch/radiocielbleu.mp3",
-      "faviconUrl": "https://static-media.streema.com/media/cache/73/ae/73aee92091d8d5f12bb7fdeab485ece6.png",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:radio-clapas-culture-citoyennete-93-5-mo",
       "name": "Radio Clapas - Culture & Citoyenneté - 93.5 Montpellier",
       "country": "FR",
@@ -6433,28 +6463,8 @@
       "codec": ""
     },
     {
-      "id": "rm:radio-grenouille",
-      "name": "Radio grenouille",
-      "country": "FR",
-      "streamUrl": "https://live.radiogrenouille.com:8443/live",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=radiogrenouille.com&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:radio-gresivaudan",
       "name": "Radio Gresivaudan",
-      "country": "FR",
-      "streamUrl": "https://live.aurafm.org/Radio-Gresivaudan",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=radio-gresivaudan.org&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:radio-gresivaudan-chambery",
-      "name": "Radio Gresivaudan Chambery",
       "country": "FR",
       "streamUrl": "https://live.aurafm.org/Radio-Gresivaudan-Chambery",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=radio-gresivaudan.org&sz=128",
@@ -7548,6 +7558,16 @@
       "country": "FR",
       "streamUrl": "https://radio12.pro-fhi.net/radio/9013/stream.mp3",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=radiorcb.net&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:rcb-radio",
+      "name": "RCB Radio",
+      "country": "FR",
+      "streamUrl": "https://rcbradio.ice.infomaniak.ch/rcbradio.aac",
+      "faviconUrl": "https://static-media.streema.com/media/cache/29/54/295433230f3c0183e72716808290fb51.jpg",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -9023,6 +9043,16 @@
       "codec": ""
     },
     {
+      "id": "rm:weihnachtstraum",
+      "name": "Weihnachtstraum",
+      "country": "FR",
+      "streamUrl": "https://stream.laut.fm/weihnachtstraum",
+      "faviconUrl": "https://static-media.streema.com/media/cache/f3/c9/f3c93ca3b526dcae4f6b2c7cda458e2c.jpg",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
       "id": "rm:wit-fm",
       "name": "Wit FM",
       "country": "FR",
@@ -9078,6 +9108,16 @@
       "country": "FR",
       "streamUrl": "https://yumicoradio.net/stream",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=yumicoradio.net&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:zone-mix",
+      "name": "Zone Mix",
+      "country": "FR",
+      "streamUrl": "https://zone-mix.stream.laut.fm/zone-mix?t302=2018-02-12_08-42-17&uuid=960992d8-7019-468f-8628-5cec46e9fa42",
+      "faviconUrl": "",
       "genre": "",
       "bitrate": 0,
       "codec": ""
