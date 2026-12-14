@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T18:55:41.935Z",
+  "generatedAt": "2026-12-14T20:35:11.240Z",
   "stations": [
     {
       "id": "rm:1-splash-jazz",
@@ -1113,6 +1113,36 @@
       "codec": ""
     },
     {
+      "id": "rm:clapas-chanson",
+      "name": "Clapas Chanson",
+      "country": "FR",
+      "streamUrl": "https://stream.radioclapas.fr/listen/clapas_chanson/radio.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=radioclapas.fr&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:clapas-jazz",
+      "name": "Clapas Jazz",
+      "country": "FR",
+      "streamUrl": "https://stream.radioclapas.fr/listen/clapas_jazz/radio.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=radioclapas.fr&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:clapas-rock",
+      "name": "Clapas Rock",
+      "country": "FR",
+      "streamUrl": "https://stream.radioclapas.fr/listen/clapas_rock/radio.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=radioclapas.fr&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
       "id": "rm:classic-fm-france",
       "name": "Classic FM France",
       "country": "FR",
@@ -1498,6 +1528,16 @@
       "country": "FR",
       "streamUrl": "https://str0.creacast.com/estfm1",
       "faviconUrl": "https://static-media.streema.com/media/cache/4f/de/4fde6189890a485e919c559cd91e57e5.jpg",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:euradio",
+      "name": "EURadio",
+      "country": "FR",
+      "streamUrl": "https://euradio.fr/stream/",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=euradio.fr&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -2338,6 +2378,16 @@
       "country": "FR",
       "streamUrl": "https://frequence3.net-radio.fr/frequence3world.flac",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=frequence3.com&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:frequence-7",
+      "name": "Fréquence 7",
+      "country": "FR",
+      "streamUrl": "https://live.aurafm.org/Frequence7",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=frequence7.net&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -3953,6 +4003,16 @@
       "codec": ""
     },
     {
+      "id": "rm:le-son-parisien-aac",
+      "name": "Le Son Parisien (aac",
+      "country": "FR",
+      "streamUrl": "https://www.lesonparisien.com/stream/aac.m3u",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=lesonparisien.com&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
       "id": "rm:le-village-pop",
       "name": "Le village pop",
       "country": "FR",
@@ -4588,6 +4648,16 @@
       "country": "FR",
       "streamUrl": "https://listen.mixfeever.com/feevermix",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=mixfeever.com&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:modular-station",
+      "name": "Modular-Station",
+      "country": "FR",
+      "streamUrl": "https://broadcast.modular-station.com/radio/8000/radio.aac",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=modular-station.com&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -6033,6 +6103,26 @@
       "codec": ""
     },
     {
+      "id": "rm:radio-ciel-bleu-107-1-fm",
+      "name": "Radio Ciel Bleu",
+      "country": "FR",
+      "streamUrl": "https://radiocielbleu.ice.infomaniak.ch/radiocielbleu.mp3",
+      "faviconUrl": "https://static-media.streema.com/media/cache/73/ae/73aee92091d8d5f12bb7fdeab485ece6.png",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:radio-clapas-culture-citoyennete-93-5-mo",
+      "name": "Radio Clapas - Culture & Citoyenneté - 93.5 Montpellier",
+      "country": "FR",
+      "streamUrl": "https://stations.radioclapas.fr/radio/8130/radio.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=radioclapas.fr&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
       "id": "rm:classique",
       "name": "Radio Classique",
       "country": "FR",
@@ -6588,16 +6678,6 @@
       "country": "FR",
       "streamUrl": "https://stream-ssl.radios-arra.fr:8443/lengadocnarbonne",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=lengadoc.eu&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:radio-marseillette",
-      "name": "Radio Marseillette",
-      "country": "FR",
-      "streamUrl": "https://rcast.pro-fhi.net:9006/stream",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=marseillettefm.com&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -7518,6 +7598,16 @@
       "country": "FR",
       "streamUrl": "https://radio12.pro-fhi.net/radio/9013/stream.mp3",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=radiorcb.net&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:rcb-radio",
+      "name": "RCB Radio",
+      "country": "FR",
+      "streamUrl": "https://rcbradio.ice.infomaniak.ch/rcbradio.aac",
+      "faviconUrl": "https://static-media.streema.com/media/cache/29/54/295433230f3c0183e72716808290fb51.jpg",
       "genre": "",
       "bitrate": 0,
       "codec": ""
