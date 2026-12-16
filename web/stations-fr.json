@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T20:35:11.240Z",
+  "generatedAt": "2026-12-16T00:07:15.240Z",
   "stations": [
     {
       "id": "rm:1-splash-jazz",
@@ -193,6 +193,16 @@
       "codec": ""
     },
     {
+      "id": "rm:africa-radio-manu-dibango-webradio",
+      "name": "Africa Radio Manu Dibango Webradio",
+      "country": "FR",
+      "streamUrl": "https://webradio7.ice.infomaniak.ch/webradio7-128.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=africaradio.com&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
       "id": "rm:africa-radio-naija-webradio",
       "name": "Africa Radio Naija Webradio",
       "country": "FR",
@@ -228,16 +238,6 @@
       "country": "FR",
       "streamUrl": "https://webradio6.ice.infomaniak.ch/webradio6-128.mp3",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=africaradio.com&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:agora-cote-d-azur",
-      "name": "AGORA CÔTE D’AZUR",
-      "country": "FR",
-      "streamUrl": "https://agoracotedazur.ice.infomaniak.ch/agoracotedazur.mp3",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=agoracotedazur.fr&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -646,7 +646,7 @@
       "id": "rm:alternative-radio",
       "name": "Alternative Radio",
       "country": "FR",
-      "streamUrl": "https://www.radioking.com/play/alternative-radio-1",
+      "streamUrl": "https://www.radioking.com/play/alternative-radio-1/224215",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=alternativeradio.over-blog.com&sz=128",
       "genre": "",
       "bitrate": 0,
@@ -1113,36 +1113,6 @@
       "codec": ""
     },
     {
-      "id": "rm:clapas-chanson",
-      "name": "Clapas Chanson",
-      "country": "FR",
-      "streamUrl": "https://stream.radioclapas.fr/listen/clapas_chanson/radio.mp3",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=radioclapas.fr&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:clapas-jazz",
-      "name": "Clapas Jazz",
-      "country": "FR",
-      "streamUrl": "https://stream.radioclapas.fr/listen/clapas_jazz/radio.mp3",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=radioclapas.fr&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:clapas-rock",
-      "name": "Clapas Rock",
-      "country": "FR",
-      "streamUrl": "https://stream.radioclapas.fr/listen/clapas_rock/radio.mp3",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=radioclapas.fr&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:classic-fm-france",
       "name": "Classic FM France",
       "country": "FR",
@@ -1528,16 +1498,6 @@
       "country": "FR",
       "streamUrl": "https://str0.creacast.com/estfm1",
       "faviconUrl": "https://static-media.streema.com/media/cache/4f/de/4fde6189890a485e919c559cd91e57e5.jpg",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:euradio",
-      "name": "EURadio",
-      "country": "FR",
-      "streamUrl": "https://euradio.fr/stream/",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=euradio.fr&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -2018,16 +1978,6 @@
       "country": "FR",
       "streamUrl": "https://listen.radioking.com/radio/467555/stream/523739",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=fm80.fr&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:fm43",
-      "name": "FM43",
-      "country": "FR",
-      "streamUrl": "https://fm43.ice.infomaniak.ch/fm43-64.aac",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=radiofm43.org&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -4583,16 +4533,6 @@
       "codec": ""
     },
     {
-      "id": "rm:meuse-fm-montmedy",
-      "name": "Meuse FM Montmédy",
-      "country": "FR",
-      "streamUrl": "https://www.radioking.com/play/meuse-fm-montmedy/237130",
-      "faviconUrl": "https://static-media.streema.com/media/cache/3e/20/3e2049f94a22556e5eefead95144e0eb.jpg",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:meuse-fm-verdun",
       "name": "Meuse FM Verdun",
       "country": "FR",
@@ -6113,16 +6053,6 @@
       "codec": ""
     },
     {
-      "id": "rm:radio-clapas-culture-citoyennete-93-5-mo",
-      "name": "Radio Clapas - Culture & Citoyenneté - 93.5 Montpellier",
-      "country": "FR",
-      "streamUrl": "https://stations.radioclapas.fr/radio/8130/radio.mp3",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=radioclapas.fr&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:classique",
       "name": "Radio Classique",
       "country": "FR",
@@ -6543,16 +6473,6 @@
       "codec": ""
     },
     {
-      "id": "rm:radio-isa-gold",
-      "name": "Radio ISA - Gold",
-      "country": "FR",
-      "streamUrl": "https://radioisa-dab-gold.ice.infomaniak.ch/radioisa-dab-gold-48.aac",
-      "faviconUrl": "https://static-media.streema.com/media/cache/3c/3b/3c3bc2bb1330ea675244317a0ff14a95.png",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:radio-istj",
       "name": "Radio ISTJ",
       "country": "FR",
@@ -6678,6 +6598,16 @@
       "country": "FR",
       "streamUrl": "https://stream-ssl.radios-arra.fr:8443/lengadocnarbonne",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=lengadoc.eu&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:radio-marseillette",
+      "name": "Radio Marseillette",
+      "country": "FR",
+      "streamUrl": "https://rcast.pro-fhi.net:9006/stream",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=marseillettefm.com&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -7758,16 +7688,6 @@
       "country": "FR",
       "streamUrl": "https://listen.radioking.com/radio/50473/stream/87415",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=reggae.fr&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:replay-news-eco-francais",
-      "name": "REPLAY NEWS - Eco (Français",
-      "country": "FR",
-      "streamUrl": "https://replaynewseco.ice.infomaniak.ch/replaynewseco-128.mp3",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=replaynews.net&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
