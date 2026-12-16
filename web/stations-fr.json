@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T00:07:15.240Z",
+  "generatedAt": "2026-12-16T15:12:57.288Z",
   "stations": [
     {
       "id": "rm:1-splash-jazz",
@@ -84,16 +84,6 @@
     },
     {
       "id": "rm:abc-lounge-radio",
-      "name": "ABC Lounge Radio",
-      "country": "FR",
-      "streamUrl": "https://cast1.asurahosting.com/proxy/julien/stream",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=abc-lounge.com&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:abc-lounge-radio-2",
       "name": "ABC LOUNGE Webradio",
       "country": "FR",
       "streamUrl": "https://str1.openstream.co/589",
@@ -193,16 +183,6 @@
       "codec": ""
     },
     {
-      "id": "rm:africa-radio-manu-dibango-webradio",
-      "name": "Africa Radio Manu Dibango Webradio",
-      "country": "FR",
-      "streamUrl": "https://webradio7.ice.infomaniak.ch/webradio7-128.mp3",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=africaradio.com&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:africa-radio-naija-webradio",
       "name": "Africa Radio Naija Webradio",
       "country": "FR",
@@ -238,6 +218,16 @@
       "country": "FR",
       "streamUrl": "https://webradio6.ice.infomaniak.ch/webradio6-128.mp3",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=africaradio.com&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:agora-cote-d-azur",
+      "name": "AGORA CÔTE D’AZUR",
+      "country": "FR",
+      "streamUrl": "https://agoracotedazur.ice.infomaniak.ch/agoracotedazur.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=agoracotedazur.fr&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -883,16 +873,6 @@
       "codec": ""
     },
     {
-      "id": "rm:c-lab",
-      "name": "C-Lab",
-      "country": "FR",
-      "streamUrl": "https://www.c-lab.fr/stream/",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=c-lab.fr&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:c9-radio",
       "name": "C9 Radio",
       "country": "FR",
@@ -1108,6 +1088,36 @@
       "country": "FR",
       "streamUrl": "https://listen.radioking.com/radio/422/stream/62785",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=cinemusic.fr&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:clapas-chanson",
+      "name": "Clapas Chanson",
+      "country": "FR",
+      "streamUrl": "https://stream.radioclapas.fr/listen/clapas_chanson/radio.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=radioclapas.fr&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:clapas-jazz",
+      "name": "Clapas Jazz",
+      "country": "FR",
+      "streamUrl": "https://stream.radioclapas.fr/listen/clapas_jazz/radio.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=radioclapas.fr&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:clapas-rock",
+      "name": "Clapas Rock",
+      "country": "FR",
+      "streamUrl": "https://stream.radioclapas.fr/listen/clapas_rock/radio.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=radioclapas.fr&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -1953,16 +1963,6 @@
       "codec": ""
     },
     {
-      "id": "rm:flor-fm-mulhouse",
-      "name": "Flor FM - Mulhouse",
-      "country": "FR",
-      "streamUrl": "https://florfm.ice.infomaniak.ch/webmulhouse.mp3",
-      "faviconUrl": "https://static-media.streema.com/media/cache/43/32/4332d7ede210cb044bda78451f2159db.png",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:fly-foot-selecta",
       "name": "Fly Foot Selecta",
       "country": "FR",
@@ -1978,6 +1978,16 @@
       "country": "FR",
       "streamUrl": "https://listen.radioking.com/radio/467555/stream/523739",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=fm80.fr&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:fm43",
+      "name": "FM43",
+      "country": "FR",
+      "streamUrl": "https://fm43.ice.infomaniak.ch/fm43-64.aac",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=radiofm43.org&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -6053,6 +6063,16 @@
       "codec": ""
     },
     {
+      "id": "rm:radio-clapas-culture-citoyennete-93-5-mo",
+      "name": "Radio Clapas - Culture & Citoyenneté - 93.5 Montpellier",
+      "country": "FR",
+      "streamUrl": "https://stations.radioclapas.fr/radio/8130/radio.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=radioclapas.fr&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
       "id": "rm:classique",
       "name": "Radio Classique",
       "country": "FR",
@@ -6468,6 +6488,16 @@
       "country": "FR",
       "streamUrl": "https://s64.radiolize.com/radio/8090/radio.mp3",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=didierdeplaige.com&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:radio-isa-gold",
+      "name": "Radio ISA - Gold",
+      "country": "FR",
+      "streamUrl": "https://radioisa-dab-gold.ice.infomaniak.ch/radioisa-dab-gold-48.aac",
+      "faviconUrl": "https://static-media.streema.com/media/cache/3c/3b/3c3bc2bb1330ea675244317a0ff14a95.png",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -7053,16 +7083,6 @@
       "codec": ""
     },
     {
-      "id": "rm:radio-scarpe-sensee",
-      "name": "Radio Scarpe Sensée",
-      "country": "FR",
-      "streamUrl": "https://radioscarpe.ice.infomaniak.ch/radioscarpe-128.mp3",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=radioscarpesensee.com&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:radio-scoop-bourg",
       "name": "Radio SCOOP - Bourg",
       "country": "FR",
@@ -7508,16 +7528,6 @@
       "country": "FR",
       "streamUrl": "https://stream.vestaradio.com/RBR?nocache=72616#",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=rbrfm.com&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:rca-nantes",
-      "name": "RCA Nantes",
-      "country": "FR",
-      "streamUrl": "https://rcanantes.ice.infomaniak.ch/rcanantes-192.mp3",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=rcalaradio.com&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
