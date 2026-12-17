@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T15:12:57.288Z",
+  "generatedAt": "2026-12-17T10:51:11.751Z",
   "stations": [
     {
       "id": "rm:1-splash-jazz",
@@ -84,6 +84,16 @@
     },
     {
       "id": "rm:abc-lounge-radio",
+      "name": "ABC Lounge Radio",
+      "country": "FR",
+      "streamUrl": "https://cast1.asurahosting.com/proxy/julien/stream",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=abc-lounge.com&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:abc-lounge-radio-2",
       "name": "ABC LOUNGE Webradio",
       "country": "FR",
       "streamUrl": "https://str1.openstream.co/589",
@@ -183,6 +193,16 @@
       "codec": ""
     },
     {
+      "id": "rm:africa-radio-manu-dibango-webradio",
+      "name": "Africa Radio Manu Dibango Webradio",
+      "country": "FR",
+      "streamUrl": "https://webradio7.ice.infomaniak.ch/webradio7-128.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=africaradio.com&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
       "id": "rm:africa-radio-naija-webradio",
       "name": "Africa Radio Naija Webradio",
       "country": "FR",
@@ -218,16 +238,6 @@
       "country": "FR",
       "streamUrl": "https://webradio6.ice.infomaniak.ch/webradio6-128.mp3",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=africaradio.com&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:agora-cote-d-azur",
-      "name": "AGORA CÔTE D’AZUR",
-      "country": "FR",
-      "streamUrl": "https://agoracotedazur.ice.infomaniak.ch/agoracotedazur.mp3",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=agoracotedazur.fr&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -873,6 +883,16 @@
       "codec": ""
     },
     {
+      "id": "rm:c-lab",
+      "name": "C-Lab",
+      "country": "FR",
+      "streamUrl": "https://www.c-lab.fr/stream/",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=c-lab.fr&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
       "id": "rm:c9-radio",
       "name": "C9 Radio",
       "country": "FR",
@@ -1513,6 +1533,16 @@
       "codec": ""
     },
     {
+      "id": "rm:euradio",
+      "name": "EURadio",
+      "country": "FR",
+      "streamUrl": "https://euradio.fr/stream/",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=euradio.fr&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
       "id": "rm:eurodance-90-radio",
       "name": "EuroDance 90 radio",
       "country": "FR",
@@ -1963,6 +1993,16 @@
       "codec": ""
     },
     {
+      "id": "rm:flor-fm-mulhouse",
+      "name": "Flor FM - Mulhouse",
+      "country": "FR",
+      "streamUrl": "https://florfm.ice.infomaniak.ch/webmulhouse.mp3",
+      "faviconUrl": "https://static-media.streema.com/media/cache/43/32/4332d7ede210cb044bda78451f2159db.png",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
       "id": "rm:fly-foot-selecta",
       "name": "Fly Foot Selecta",
       "country": "FR",
@@ -2378,16 +2418,6 @@
       "country": "FR",
       "streamUrl": "https://stream-ssl.radios-arra.fr:8443/frequenceluz",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=frequenceluz.com&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:frequence-mistral-avignon",
-      "name": "Fréquence Mistral Avignon",
-      "country": "FR",
-      "streamUrl": "https://azuracast.fmistral-serveur.com/listen/fm_avignon/radio.mp3",
-      "faviconUrl": "https://static-media.streema.com/media/cache/7d/5e/7d5ed5458dcd6486ede28e9950a593e4.png",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -7218,16 +7248,6 @@
       "country": "FR",
       "streamUrl": "https://www.radioking.com/play/radio-stonewall",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=radiostonewall.com&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:radio-sud-besancon",
-      "name": "Radio Sud Besançon",
-      "country": "FR",
-      "streamUrl": "https://radiosudbesancon.ice.infomaniak.ch/radiosudbesancon-128.mp3",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=radiosud.net&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
