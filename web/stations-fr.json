@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T10:51:11.751Z",
+  "generatedAt": "2026-12-18T10:25:10.391Z",
   "stations": [
     {
       "id": "rm:1-splash-jazz",
@@ -8,16 +8,6 @@
       "country": "FR",
       "streamUrl": "https://ais-sa2.cdnstream1.com/2346_128.mp3",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=splashradio.eu&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:100-pop-new-wave",
-      "name": "100% POP - NEW WAVE",
-      "country": "FR",
-      "streamUrl": "https://streaming.brol.tech/jamendolounge",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=rb.gy&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -238,6 +228,16 @@
       "country": "FR",
       "streamUrl": "https://webradio6.ice.infomaniak.ch/webradio6-128.mp3",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=africaradio.com&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:agora-cote-d-azur",
+      "name": "AGORA CÔTE D’AZUR",
+      "country": "FR",
+      "streamUrl": "https://agoracotedazur.ice.infomaniak.ch/agoracotedazur.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=agoracotedazur.fr&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -1163,16 +1163,6 @@
       "codec": ""
     },
     {
-      "id": "rm:cocorico-radio",
-      "name": "Cocorico Radio",
-      "country": "FR",
-      "streamUrl": "https://play.radioking.io/cocorico",
-      "faviconUrl": "https://static-media.streema.com/media/cache/7f/8c/7f8c5700243b18bf8d63c352a28512fa.jpg",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:collector-radio",
       "name": "Collector Radio",
       "country": "FR",
@@ -1528,16 +1518,6 @@
       "country": "FR",
       "streamUrl": "https://str0.creacast.com/estfm1",
       "faviconUrl": "https://static-media.streema.com/media/cache/4f/de/4fde6189890a485e919c559cd91e57e5.jpg",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:euradio",
-      "name": "EURadio",
-      "country": "FR",
-      "streamUrl": "https://euradio.fr/stream/",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=euradio.fr&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -2418,6 +2398,16 @@
       "country": "FR",
       "streamUrl": "https://stream-ssl.radios-arra.fr:8443/frequenceluz",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=frequenceluz.com&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:frequence-mistral-avignon",
+      "name": "Fréquence Mistral Avignon",
+      "country": "FR",
+      "streamUrl": "https://azuracast.fmistral-serveur.com/listen/fm_avignon/radio.mp3",
+      "faviconUrl": "https://static-media.streema.com/media/cache/7d/5e/7d5ed5458dcd6486ede28e9950a593e4.png",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -4708,6 +4698,16 @@
       "country": "FR",
       "streamUrl": "https://www.mylene.net/mp3/a_tout_jamais_npd_s_remix.mp3",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=mylene.net&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:nebulah-radio",
+      "name": "Nebulah Radio",
+      "country": "FR",
+      "streamUrl": "https://www.radioking.com/play/nebulah-radio",
+      "faviconUrl": "https://static-media.streema.com/media/cache/5e/e2/5ee239fd741ae019d7280cae4c49338a.jpg",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -7113,6 +7113,16 @@
       "codec": ""
     },
     {
+      "id": "rm:radio-scarpe-sensee",
+      "name": "Radio Scarpe Sensée",
+      "country": "FR",
+      "streamUrl": "https://radioscarpe.ice.infomaniak.ch/radioscarpe-128.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=radioscarpesensee.com&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
       "id": "rm:radio-scoop-bourg",
       "name": "Radio SCOOP - Bourg",
       "country": "FR",
@@ -7248,6 +7258,16 @@
       "country": "FR",
       "streamUrl": "https://www.radioking.com/play/radio-stonewall",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=radiostonewall.com&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:radio-sud-besancon",
+      "name": "Radio Sud Besançon",
+      "country": "FR",
+      "streamUrl": "https://radiosudbesancon.ice.infomaniak.ch/radiosudbesancon-128.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=radiosud.net&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -7493,26 +7513,6 @@
       "codec": ""
     },
     {
-      "id": "rm:radios-libres-en-perigord-rlp102-3-aac-6",
-      "name": "Radios Libres en Perigord - RLP102.3 - AAC+ 64",
-      "country": "FR",
-      "streamUrl": "https://direct.radioslibresenperigord.com/rlp.64.aac",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=radioslibresenperigord.com&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:radios-libres-en-perigord-rlp102-3-mp3-1",
-      "name": "Radios Libres en Perigord - RLP102.3 - MP3 192",
-      "country": "FR",
-      "streamUrl": "https://direct.radioslibresenperigord.com/rlp.192.mp3",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=radioslibresenperigord.com&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:radiovino",
       "name": "RadioVino",
       "country": "FR",
@@ -7718,6 +7718,16 @@
       "country": "FR",
       "streamUrl": "https://listen.radioking.com/radio/50473/stream/87415",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=reggae.fr&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:replay-news-eco-francais",
+      "name": "REPLAY NEWS - Eco (Français",
+      "country": "FR",
+      "streamUrl": "https://replaynewseco.ice.infomaniak.ch/replaynewseco-128.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=replaynews.net&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -9018,16 +9028,6 @@
       "country": "FR",
       "streamUrl": "https://s34.myradiostream.com/12340/listen.mp3",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=waveradio.fm&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:radio-premiere",
-      "name": "Webinfo.News",
-      "country": "FR",
-      "streamUrl": "https://ecmanager3.pro-fhi.net:1190/stream",
-      "faviconUrl": "https://static-media.streema.com/media/cache/97/b0/97b076c2476fdd9ca07a3e4e20b5eb9d.jpg",
       "genre": "",
       "bitrate": 0,
       "codec": ""
