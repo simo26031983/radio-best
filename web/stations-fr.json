@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T09:55:23.364Z",
+  "generatedAt": "2026-12-20T09:58:49.347Z",
   "stations": [
     {
       "id": "rm:1-splash-jazz",
@@ -337,6 +337,16 @@
       "name": "Algorythme Radio",
       "country": "FR",
       "streamUrl": "https://radio3.pro-fhi.net/flux-ejzloxke/stream",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=algorythmeradio.com&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:algorythme-uk-garage",
+      "name": "Algorythme UK Garage",
+      "country": "FR",
+      "streamUrl": "https://ukg.algorythmeradio.com/stream",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=algorythmeradio.com&sz=128",
       "genre": "",
       "bitrate": 0,
@@ -1357,6 +1367,16 @@
       "name": "Djam Radio - AAC192LC",
       "country": "FR",
       "streamUrl": "https://stream9.xdevel.com/audio1s976748-1515/stream/icecast.audio",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=djam.radio&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:djam-radio-flac-1411-kbps",
+      "name": "Djam Radio - Flac 1411 Kbps",
+      "country": "FR",
+      "streamUrl": "https://stream10.xdevel.com/audio15s976748-2280/stream/icecast.audio",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=djam.radio&sz=128",
       "genre": "",
       "bitrate": 0,
@@ -3873,6 +3893,36 @@
       "codec": ""
     },
     {
+      "id": "rm:le-bon-mix-dynamic-aac192lc",
+      "name": "Le Bon Mix Dynamic - AAC192LC",
+      "country": "FR",
+      "streamUrl": "https://stream10.xdevel.com/audio15s976748-2112/stream/icecast.audio",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=lebonmix.radio&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:le-bon-mix-hifi-flac-1411-kbps",
+      "name": "Le Bon Mix HiFi Flac 1411 Kbps",
+      "country": "FR",
+      "streamUrl": "https://stream10.xdevel.com/audio17s976748-2218/stream/icecast.audio",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=lebonmix.radio&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:le-bon-mix-radio-97-9",
+      "name": "Le Bon Mix Radio 97.9",
+      "country": "FR",
+      "streamUrl": "https://stream10.xdevel.com/audio13s976748-2017/stream/icecast.audio",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=lebonmix.radio&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
       "id": "rm:le-bouquet-granvillais",
       "name": "Le bouquet Granvillais",
       "country": "FR",
@@ -3928,6 +3978,16 @@
       "country": "FR",
       "streamUrl": "https://icecast.radiofrance.fr/mouv-hifi.aac",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=mouv.fr&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:le-poste-parisien",
+      "name": "Le poste parisien",
+      "country": "FR",
+      "streamUrl": "https://stream10.xdevel.com/audio12s976748-1798/stream/icecast.audio",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=posteparisien.fr&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -4578,16 +4638,6 @@
       "country": "FR",
       "streamUrl": "https://listen.mixfeever.com/feevermix",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=mixfeever.com&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:modular-station",
-      "name": "Modular-Station",
-      "country": "FR",
-      "streamUrl": "https://broadcast.modular-station.com/radio/8000/radio.aac",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=modular-station.com&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -7363,6 +7413,16 @@
       "codec": ""
     },
     {
+      "id": "rm:radio-vaticana-francais",
+      "name": "Radio Vaticana Francais",
+      "country": "FR",
+      "streamUrl": "https://radio.vaticannews.va/stream-fr",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=vaticannews.va&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
       "id": "rm:radio-vibration",
       "name": "Radio Vibration",
       "country": "FR",
@@ -8148,6 +8208,26 @@
       "country": "FR",
       "streamUrl": "https://us2.amfmph.com:2199/tunein/rmnbacolod-stream.pls",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=rmn.bzh&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:rock-folk-rock-n-folk",
+      "name": "Rock & Folk (rock n folk",
+      "country": "FR",
+      "streamUrl": "https://rockfolk.ice.infomaniak.ch/rockfolk.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=rocknfolk.com&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:rock-folk-radio",
+      "name": "Rock&Folk Radio",
+      "country": "FR",
+      "streamUrl": "https://rockfolk.ice.infomaniak.ch/rockfolk.mp3?t=1641651522250",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=rocknfolk.com&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
