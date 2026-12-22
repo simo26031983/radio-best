@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T11:38:04.208Z",
+  "generatedAt": "2026-12-22T11:12:20.165Z",
   "stations": [
     {
       "id": "rm:1-splash-jazz",
@@ -2043,6 +2043,16 @@
       "codec": ""
     },
     {
+      "id": "rm:fpp-frequence-paris-plurielle-rfpp",
+      "name": "FPP Fréquence Paris Plurielle rfpp",
+      "country": "FR",
+      "streamUrl": "https://direct.rfpp.net/fpp.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=rfpp.net&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
       "id": "rm:francais-dans-le-monde",
       "name": "Francais dans le monde",
       "country": "FR",
@@ -3708,16 +3718,6 @@
       "country": "FR",
       "streamUrl": "https://radio.lagrandeevasion.fr/evasion",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=lagrandeevasion.fr&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:la-grande-ourse",
-      "name": "La Grande Ourse",
-      "country": "FR",
-      "streamUrl": "https://cast.lagrandeourse.radio.fm/listen/radio/live.mp3",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=lagrandeourse.radio.fm&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -6668,6 +6668,16 @@
       "country": "FR",
       "streamUrl": "https://stream-ssl.radios-arra.fr:8443/lengadocnarbonne",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=lengadoc.eu&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:radio-marseillette",
+      "name": "Radio Marseillette",
+      "country": "FR",
+      "streamUrl": "https://rcast.pro-fhi.net:9006/stream",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=marseillettefm.com&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
