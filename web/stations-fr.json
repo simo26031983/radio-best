@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T11:12:20.165Z",
+  "generatedAt": "2026-12-23T11:17:07.091Z",
   "stations": [
     {
       "id": "rm:1-splash-jazz",
@@ -3723,6 +3723,16 @@
       "codec": ""
     },
     {
+      "id": "rm:la-grande-ourse",
+      "name": "La Grande Ourse",
+      "country": "FR",
+      "streamUrl": "https://cast.lagrandeourse.radio.fm/listen/radio/live.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=lagrandeourse.radio.fm&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
       "id": "rm:la-grosse-radio-metal-192-kbit-s",
       "name": "La Grosse Radio METAL - 192 kbit/s",
       "country": "FR",
@@ -5643,16 +5653,6 @@
       "codec": ""
     },
     {
-      "id": "rm:public-health-radio-italiano",
-      "name": "Public Health Radio Italiano",
-      "country": "FR",
-      "streamUrl": "https://publichealthradioit.ice.infomaniak.ch/publichealthradioit-128.mp3",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=publicsante.com&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:public-health-radio-portugues",
       "name": "Public Health Radio Portugues",
       "country": "FR",
@@ -5978,26 +5978,6 @@
       "country": "FR",
       "streamUrl": "https://radio.radiobrony.fr/ogg",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=radiobrony.fr&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:radio-broussaille",
-      "name": "Radio Broussaille",
-      "country": "FR",
-      "streamUrl": "https://stream.radiobroussaille.fr:8443/broussaille-hifi",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=radiobroussaille.fr&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:radio-broussaille-lo-fi-aac-128",
-      "name": "Radio Broussaille (Lo-Fi AAC 128",
-      "country": "FR",
-      "streamUrl": "https://stream.radiobroussaille.fr:8443/broussaille-lofi",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=radiobroussaille.fr&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -6418,16 +6398,6 @@
       "country": "FR",
       "streamUrl": "https://stunnel2.cyber-streaming.com:9276/stream?type=http&nocache=27045",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=radiofusion.fr&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:radio-fuze",
-      "name": "Radio Fuze",
-      "country": "FR",
-      "streamUrl": "https://stream-ssl.radios-arra.fr:8443/fuze",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=radiofuze.fr&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
