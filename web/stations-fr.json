@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T11:15:49.856Z",
+  "generatedAt": "2026-12-25T11:24:35.605Z",
   "stations": [
     {
       "id": "rm:1-splash-jazz",
@@ -1348,16 +1348,6 @@
       "country": "FR",
       "streamUrl": "https://hosting.studioradiomedia.fr:2955/stream",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=assodistorsion.fr&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:divergence-fm",
-      "name": "Divergence FM",
-      "country": "FR",
-      "streamUrl": "https://stream.divergence-fm.org:8001/divergence.mp3",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=divergence-fm.org&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -8238,6 +8228,16 @@
       "country": "FR",
       "streamUrl": "https://player.rockenfolie.com/",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=rockenfolie.com&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:rockline-pop-rock",
+      "name": "Rockline Soft Rock",
+      "country": "FR",
+      "streamUrl": "https://ice.creacast.com/rockline_pop_rock",
+      "faviconUrl": "https://static-media.streema.com/media/cache/81/24/81242207a764266ca1309ec9c71605cc.jpg",
       "genre": "",
       "bitrate": 0,
       "codec": ""
