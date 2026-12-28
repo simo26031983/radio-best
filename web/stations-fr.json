@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T11:00:36.299Z",
+  "generatedAt": "2026-12-28T12:54:03.355Z",
   "stations": [
     {
       "id": "rm:1-splash-jazz",
@@ -733,16 +733,6 @@
       "codec": ""
     },
     {
-      "id": "rm:beemboomradio",
-      "name": "beemboomradio",
-      "country": "FR",
-      "streamUrl": "https://listen.radioking.com/radio/299368/stream/356549",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=beemboomradio.com&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:beur-fm-rouen",
       "name": "Beur FM",
       "country": "FR",
@@ -1108,6 +1098,36 @@
       "country": "FR",
       "streamUrl": "https://listen.radioking.com/radio/422/stream/62785",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=cinemusic.fr&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:clapas-chanson",
+      "name": "Clapas Chanson",
+      "country": "FR",
+      "streamUrl": "https://stream.radioclapas.fr/listen/clapas_chanson/radio.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=radioclapas.fr&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:clapas-jazz",
+      "name": "Clapas Jazz",
+      "country": "FR",
+      "streamUrl": "https://stream.radioclapas.fr/listen/clapas_jazz/radio.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=radioclapas.fr&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:clapas-rock",
+      "name": "Clapas Rock",
+      "country": "FR",
+      "streamUrl": "https://stream.radioclapas.fr/listen/clapas_rock/radio.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=radioclapas.fr&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -3073,6 +3093,16 @@
       "codec": ""
     },
     {
+      "id": "rm:i2-radio",
+      "name": "i2 Radio",
+      "country": "FR",
+      "streamUrl": "https://www.radioking.com/play/i2-radio",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=radioking.com&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
       "id": "rm:iaradio",
       "name": "IAradio",
       "country": "FR",
@@ -3293,6 +3323,16 @@
       "codec": ""
     },
     {
+      "id": "rm:info-rc",
+      "name": "Info RC",
+      "country": "FR",
+      "streamUrl": "https://live.aurafm.org/InfoRC",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=inforc.fr&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
       "id": "rm:infraordinary-five-radio-stations",
       "name": "Infraordinary Five Radio Stations",
       "country": "FR",
@@ -3358,6 +3398,16 @@
       "country": "FR",
       "streamUrl": "https://radio12.pro-fhi.net/radio/9174/stream?fbclid=IwAR3SdOLxThn4vewpYN2LWNu1a_R8iZAmAU4hT7_VTD5wRNTiuKzQ3h5liE8",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=jackrockslive.net&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:jade-fm",
+      "name": "Jade FM",
+      "country": "FR",
+      "streamUrl": "https://diffusion.lafrap.fr/radiochrono.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=jadefm.fr&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -3808,6 +3858,16 @@
       "country": "FR",
       "streamUrl": "https://latitude.ice.infomaniak.ch/troyes.aac",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=latitude.fm&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:laurent-dine-iglesias",
+      "name": "Laurent DINE IGLESIAS",
+      "country": "FR",
+      "streamUrl": "https://radio7.pro-fhi.net:19141/milleniumfm.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=milleniumfm.fr&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -5493,16 +5553,6 @@
       "codec": ""
     },
     {
-      "id": "rm:pinata",
-      "name": "Pinata",
-      "country": "FR",
-      "streamUrl": "https://listen.radioking.com/radio/96031/stream/134656",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=pinataradio.com&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:pistache-la-radio",
       "name": "Pistache La Radio",
       "country": "FR",
@@ -5617,6 +5667,16 @@
       "name": "Public Health Radio Portugues",
       "country": "FR",
       "streamUrl": "https://publichealthradiopt.ice.infomaniak.ch/publichealthradiopt-128.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=publicsante.com&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:public-sante-detente",
+      "name": "Public Sante Detente",
+      "country": "FR",
+      "streamUrl": "https://publicsantedetente.ice.infomaniak.ch/publicsantedetente-192.mp3",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=publicsante.com&sz=128",
       "genre": "",
       "bitrate": 0,
@@ -6043,6 +6103,16 @@
       "codec": ""
     },
     {
+      "id": "rm:radio-clapas-culture-citoyennete-93-5-mo",
+      "name": "Radio Clapas - Culture & Citoyenneté - 93.5 Montpellier",
+      "country": "FR",
+      "streamUrl": "https://stations.radioclapas.fr/radio/8130/radio.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=radioclapas.fr&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
       "id": "rm:classique",
       "name": "Radio Classique",
       "country": "FR",
@@ -6373,16 +6443,6 @@
       "codec": ""
     },
     {
-      "id": "rm:radio-galaxie-31",
-      "name": "Radio Galaxie 31",
-      "country": "FR",
-      "streamUrl": "https://stream-ssl.radios-arra.fr:8443/radiogalaxie",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=radiogalaxie31.com&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:radio-gandharva-gana",
       "name": "Radio Gandharva Gana",
       "country": "FR",
@@ -6568,16 +6628,6 @@
       "country": "FR",
       "streamUrl": "https://flux.radiolabelleaventure.com/listen/radio_la_belle_aventure/radio.mp3",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=radiolabelleaventure.com&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:radio-lapurdi-irratia",
-      "name": "Radio Lapurdi Irratia",
-      "country": "FR",
-      "streamUrl": "https://direct.lapurdi.net/radio-lapurdi",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=lapurdi.net&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -6858,46 +6908,6 @@
       "country": "FR",
       "streamUrl": "https://www.radiopommedapi.com/radio.aac",
       "faviconUrl": "",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:radio-presence-figeac",
-      "name": "Radio Presence Figeac",
-      "country": "FR",
-      "streamUrl": "https://direct.radiopresence.com/radio-presence-figeac",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=radiopresence.com&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:radio-presence-lot",
-      "name": "Radio Presence Lot",
-      "country": "FR",
-      "streamUrl": "https://direct.radiopresence.com/radio-presence-lot",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=radiopresence.com&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:radio-presence-pyrenees",
-      "name": "Radio Presence Pyrenees",
-      "country": "FR",
-      "streamUrl": "https://live.radiopresence.com/radio-presence-pyrenees",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=radiopresence.com&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:radio-presence-toulouse",
-      "name": "Radio Présence Toulouse",
-      "country": "FR",
-      "streamUrl": "https://direct.radiopresence.com/presence",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=radiopresence.com&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
