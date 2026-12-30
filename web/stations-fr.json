@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T12:09:30.440Z",
+  "generatedAt": "2026-12-30T11:39:46.003Z",
   "stations": [
     {
       "id": "rm:1-splash-jazz",
@@ -668,16 +668,6 @@
       "country": "FR",
       "streamUrl": "https://ecmanager3.pro-fhi.net:1290/;",
       "faviconUrl": "https://static-media.streema.com/media/cache/37/e7/37e76e4ceef031cfe41dba29973fcd66.jpg",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:antxeta-irratia",
-      "name": "Antxeta irratia",
-      "country": "FR",
-      "streamUrl": "https://streaming.antxetamedia.eus:8443/antxeta1",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=antxetamedia.eus&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -1458,6 +1448,16 @@
       "country": "FR",
       "streamUrl": "https://listen.radioking.com/radio/497074/stream/554176",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=ed92.org&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:efr12-radio",
+      "name": "EFR12 Radio",
+      "country": "FR",
+      "streamUrl": "https://listen.radioking.com/radio/151768/stream/192217",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=efr12.com&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -4593,16 +4593,6 @@
       "codec": ""
     },
     {
-      "id": "rm:mister-couzin",
-      "name": "Mister couzin",
-      "country": "FR",
-      "streamUrl": "https://www.mistercouzin.net/listen",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=mistercouzin.net&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:mix-machine-radio",
       "name": "Mix Machine Radio",
       "country": "FR",
@@ -5933,16 +5923,6 @@
       "codec": ""
     },
     {
-      "id": "rm:radio-beton-tours-93-6",
-      "name": "Radio Béton - Tours 93.6",
-      "country": "FR",
-      "streamUrl": "https://stream.radiobeton.com:8001/stream.mp3",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=radiobeton.com&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:radio-boa",
       "name": "Radio BOA",
       "country": "FR",
@@ -6463,16 +6443,6 @@
       "codec": ""
     },
     {
-      "id": "rm:radio-galaxie-31",
-      "name": "Radio Galaxie 31",
-      "country": "FR",
-      "streamUrl": "https://stream-ssl.radios-arra.fr:8443/radiogalaxie",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=radiogalaxie31.com&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:radio-gandharva-gana",
       "name": "Radio Gandharva Gana",
       "country": "FR",
@@ -6736,7 +6706,7 @@
       "id": "rm:radio-mega",
       "name": "Radio Méga",
       "country": "FR",
-      "streamUrl": "https://stream.ferarock.org:8020/radio-mega",
+      "streamUrl": "https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio-aw/5fada56fe4e09508207a7951?",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=radio-mega.com&sz=128",
       "genre": "",
       "bitrate": 0,
