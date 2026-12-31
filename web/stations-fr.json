@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T11:39:46.003Z",
+  "generatedAt": "2026-12-31T12:01:06.619Z",
   "stations": [
     {
       "id": "rm:1-splash-jazz",
@@ -668,6 +668,16 @@
       "country": "FR",
       "streamUrl": "https://ecmanager3.pro-fhi.net:1290/;",
       "faviconUrl": "https://static-media.streema.com/media/cache/37/e7/37e76e4ceef031cfe41dba29973fcd66.jpg",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:antxeta-irratia",
+      "name": "Antxeta irratia",
+      "country": "FR",
+      "streamUrl": "https://streaming.antxetamedia.eus:8443/antxeta1",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=antxetamedia.eus&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -2443,16 +2453,6 @@
       "codec": ""
     },
     {
-      "id": "rm:frequence-sille",
-      "name": "Fréquence Sillé",
-      "country": "FR",
-      "streamUrl": "https://stric6.streamakaci.com/frequencesille.mp3",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=frequence-sille.org&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:frequence-tropicale",
       "name": "Frequence tropicale",
       "country": "FR",
@@ -2588,6 +2588,16 @@
       "country": "FR",
       "streamUrl": "https://fr.radioking.com/play/galaxietek",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=galaxieradio.fr&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:gay-radio",
+      "name": "Gay Radio",
+      "country": "FR",
+      "streamUrl": "https://agraudio.fr/listen/agr/radio.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=gayradio.fr&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -5923,6 +5933,26 @@
       "codec": ""
     },
     {
+      "id": "rm:radio-beguin",
+      "name": "radio béguin",
+      "country": "FR",
+      "streamUrl": "https://stream.radiobeguin.com/listen/radio_b%C3%A9guin/radio.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=listen.radioking.com&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:radio-beton-tours-93-6",
+      "name": "Radio Béton - Tours 93.6",
+      "country": "FR",
+      "streamUrl": "https://stream.radiobeton.com:8001/stream.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=radiobeton.com&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
       "id": "rm:radio-boa",
       "name": "Radio BOA",
       "country": "FR",
@@ -6443,6 +6473,16 @@
       "codec": ""
     },
     {
+      "id": "rm:radio-galaxie-31",
+      "name": "Radio Galaxie 31",
+      "country": "FR",
+      "streamUrl": "https://stream-ssl.radios-arra.fr:8443/radiogalaxie",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=radiogalaxie31.com&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
       "id": "rm:radio-gandharva-gana",
       "name": "Radio Gandharva Gana",
       "country": "FR",
@@ -6833,6 +6873,16 @@
       "codec": ""
     },
     {
+      "id": "rm:radio-occitania",
+      "name": "Radio Occitania",
+      "country": "FR",
+      "streamUrl": "https://icecast.radio-occitania.com/occitania",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=radio-occitania.com&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
       "id": "rm:radio-odyssey",
       "name": "Radio Odyssey",
       "country": "FR",
@@ -6873,6 +6923,16 @@
       "codec": ""
     },
     {
+      "id": "rm:radio-partage",
+      "name": "Radio Partage",
+      "country": "FR",
+      "streamUrl": "https://manager11.streamradio.fr:2235/stream",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=radiopartage.net&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
       "id": "rm:radio-pfm",
       "name": "Radio PFM",
       "country": "FR",
@@ -6898,6 +6958,16 @@
       "country": "FR",
       "streamUrl": "https://stream-1.pleinair.net:8443/dr_jura.mp3",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=pleinair.net&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:radio-pluriel",
+      "name": "Radio Pluriel",
+      "country": "FR",
+      "streamUrl": "https://panel.streamradio.fr:8050/stream",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=radiopluriel.fr&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
