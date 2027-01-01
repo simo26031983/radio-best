@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T12:01:06.619Z",
+  "generatedAt": "2027-01-01T12:23:08.807Z",
   "stations": [
     {
       "id": "rm:1-splash-jazz",
@@ -743,16 +743,6 @@
       "codec": ""
     },
     {
-      "id": "rm:beur-fm-rouen",
-      "name": "Beur FM",
-      "country": "FR",
-      "streamUrl": "https://beurfm.ice.infomaniak.ch/beurfm-high.mp3",
-      "faviconUrl": "https://static-media.streema.com/media/cache/06/4d/064dc000ab333302e5aee84cf556788f.jpg",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:bfmbiz",
       "name": "BFM Business",
       "country": "FR",
@@ -1348,16 +1338,6 @@
       "country": "FR",
       "streamUrl": "https://hosting.studioradiomedia.fr:2955/stream",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=assodistorsion.fr&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:divergence-fm",
-      "name": "Divergence FM",
-      "country": "FR",
-      "streamUrl": "https://stream.divergence-fm.org:8001/divergence.mp3",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=divergence-fm.org&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -3098,16 +3078,6 @@
       "country": "FR",
       "streamUrl": "https://streaming.hotmixradio.com/hotmix-frenchy-fr-mp3?",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=hotmixradio.com&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:https-misato-ru-hoster-com-8079-stream",
-      "name": "https://misato.ru-hoster.com:8079/stream",
-      "country": "FR",
-      "streamUrl": "https://misato.ru-hoster.com:8079/stream",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=misato.ru-hoster.com&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -6623,16 +6593,6 @@
       "codec": ""
     },
     {
-      "id": "rm:radio-karata",
-      "name": "Radio Karata",
-      "country": "FR",
-      "streamUrl": "https://dynstreamgradioflux.fr:8060/stream",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=radiokarata.com&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:radio-kerne",
       "name": "Radio Kerne",
       "country": "FR",
@@ -7406,7 +7366,7 @@
       "id": "rm:radio-u",
       "name": "Radio U",
       "country": "FR",
-      "streamUrl": "https://listen.radioking.com/radio/474857/stream/531260",
+      "streamUrl": "https://stream4.vestaradio.com/RadioUnivers",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=radio-u.org&sz=128",
       "genre": "",
       "bitrate": 0,
@@ -8328,16 +8288,6 @@
       "country": "FR",
       "streamUrl": "https://l.rootslegacy.fr/;",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=rootslegacy.fr&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:rstlss",
-      "name": "RSTLSS",
-      "country": "FR",
-      "streamUrl": "https://stream.radiosolution.fr/rstlss.mp3",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=rstlss.com&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
