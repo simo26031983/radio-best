@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T12:23:08.807Z",
+  "generatedAt": "2027-01-02T11:13:14.521Z",
   "stations": [
     {
       "id": "rm:1-splash-jazz",
@@ -337,16 +337,6 @@
       "name": "Algorythme Radio",
       "country": "FR",
       "streamUrl": "https://radio3.pro-fhi.net/flux-ejzloxke/stream",
-      "faviconUrl": "https://www.google.com/s2/favicons?domain=algorythmeradio.com&sz=128",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
-      "id": "rm:algorythme-uk-garage",
-      "name": "Algorythme UK Garage",
-      "country": "FR",
-      "streamUrl": "https://ukg.algorythmeradio.com/stream",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=algorythmeradio.com&sz=128",
       "genre": "",
       "bitrate": 0,
@@ -738,6 +728,16 @@
       "country": "FR",
       "streamUrl": "https://listen.radioking.com/radio/299368/stream/356549",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=beemboomradio.com&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:beur-fm-rouen",
+      "name": "Beur FM",
+      "country": "FR",
+      "streamUrl": "https://beurfm.ice.infomaniak.ch/beurfm-high.mp3",
+      "faviconUrl": "https://static-media.streema.com/media/cache/06/4d/064dc000ab333302e5aee84cf556788f.jpg",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -1183,16 +1183,6 @@
       "codec": ""
     },
     {
-      "id": "rm:cool-radio-france",
-      "name": "COOL RADIO FRANCE",
-      "country": "FR",
-      "streamUrl": "https://cool-radio.fr/listen/coolradio/radio.mp3",
-      "faviconUrl": "https://static-media.streema.com/media/cache/81/36/8136112be1f2217ef7bab38c3540e3b7.jpg",
-      "genre": "",
-      "bitrate": 0,
-      "codec": ""
-    },
-    {
       "id": "rm:cote-sud-fm",
       "name": "COTE SUD FM",
       "country": "FR",
@@ -1338,6 +1328,16 @@
       "country": "FR",
       "streamUrl": "https://hosting.studioradiomedia.fr:2955/stream",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=assodistorsion.fr&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:divergence-fm",
+      "name": "Divergence FM",
+      "country": "FR",
+      "streamUrl": "https://stream.divergence-fm.org:8001/divergence.mp3",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=divergence-fm.org&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
@@ -3078,6 +3078,16 @@
       "country": "FR",
       "streamUrl": "https://streaming.hotmixradio.com/hotmix-frenchy-fr-mp3?",
       "faviconUrl": "https://www.google.com/s2/favicons?domain=hotmixradio.com&sz=128",
+      "genre": "",
+      "bitrate": 0,
+      "codec": ""
+    },
+    {
+      "id": "rm:https-misato-ru-hoster-com-8079-stream",
+      "name": "https://misato.ru-hoster.com:8079/stream",
+      "country": "FR",
+      "streamUrl": "https://misato.ru-hoster.com:8079/stream",
+      "faviconUrl": "https://www.google.com/s2/favicons?domain=misato.ru-hoster.com&sz=128",
       "genre": "",
       "bitrate": 0,
       "codec": ""
